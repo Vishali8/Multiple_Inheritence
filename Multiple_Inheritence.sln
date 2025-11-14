@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36301.6 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Multiple_Inheritence", "Multiple_Inheritence\Multiple_Inheritence.csproj", "{2D6C1C5C-7027-45B8-B2E3-1712C5837638}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2D6C1C5C-7027-45B8-B2E3-1712C5837638}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2D6C1C5C-7027-45B8-B2E3-1712C5837638}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2D6C1C5C-7027-45B8-B2E3-1712C5837638}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2D6C1C5C-7027-45B8-B2E3-1712C5837638}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {892A0367-F80E-4223-AE8D-EC639FE0407A}
+	EndGlobalSection
+EndGlobal
